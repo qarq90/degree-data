@@ -17,3 +17,8 @@
 /SEM 6/WEBX/Experiments/EXP7
 
 /SEM 7/SAD/Assignments/Assignment 2/2026-09-30 20-51-10.mp4
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
